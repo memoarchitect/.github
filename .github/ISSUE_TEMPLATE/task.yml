@@ -1,0 +1,15 @@
+name: Implementation task
+description: Track an agreed change to this repository.
+body:
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and related discussion
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: How to verify completion
+    validations:
+      required: true
