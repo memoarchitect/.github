@@ -1,0 +1,15 @@
+name: Community file review
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate shared defaults
+        run: |
+          ruby -ryaml -e 'Dir[".github/ISSUE_TEMPLATE/*.yml"].each { |file| YAML.load_file(file) }'
+          for file in profile/README.md CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md SUPPORT.md .github/PULL_REQUEST_TEMPLATE.md; do
+            test -s "$file"
+          done

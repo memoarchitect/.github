@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask a question or suggest an idea
+    url: https://github.com/orgs/memoarchitect/discussions
+    about: Discuss an approach before opening a task.

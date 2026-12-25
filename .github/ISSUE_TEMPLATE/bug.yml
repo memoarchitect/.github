@@ -1,0 +1,22 @@
+name: Report a reproducible bug
+description: Describe an observable defect using synthetic data.
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Product version and platform
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Exclude secrets, personal information and proprietary models.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual results
+    validations:
+      required: true
